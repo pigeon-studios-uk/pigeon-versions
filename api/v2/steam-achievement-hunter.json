@@ -5,22 +5,20 @@
   "status": "active",
   "notice": null,
   "latest": {
-    "version": "1.0.1",
+    "version": "1.0.2",
     "date": "2026-12-06",
-    "title": "Version 1.0.1",
+    "title": "Small touches: progress cards say where to get the app, and Home is spaced evenly",
     "security": false,
     "highlights": [
-      "The Licence and the Terms of Use and Disclaimer, as updated on our website on 6 December 2026. The Licence now gives free advice services for Scotland, Wales and Northern Ireland too, and both say…",
-      "The Progress page and every Settings tab now use the whole window, at any size. The completion bars scale to fit.",
-      "Settings → Legal lists the documents as cards, each with its own icon.",
-      "Settings → Credits shows the Pigeon Studios logo."
+      "Progress cards show where to get the app, pigeonstudios.co.uk, next to its name.",
+      "On Home, the scan card and Check it yourself no longer touch."
     ],
-    "url": "https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.0.1"
+    "url": "https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.0.2"
   },
   "minimum_version": null,
   "security_releases": [],
   "links": {
-    "download": "https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.0.1",
+    "download": "https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.0.2",
     "repository": "https://github.com/pigeon-studios-uk/steam-achievement-hunter",
     "store": null,
     "support": "https://pigeonstudios.co.uk/support/"

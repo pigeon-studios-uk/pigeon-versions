@@ -13,6 +13,17 @@
   "minimum_version": null,
   "releases": [
     {
+      "version": "1.0.2",
+      "date": "2026-12-06",
+      "title": "Small touches: progress cards say where to get the app, and Home is spaced evenly",
+      "security": false,
+      "url": "https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.0.2",
+      "notes": [
+        "Progress cards show where to get the app, pigeonstudios.co.uk, next to its name.",
+        "On Home, the scan card and Check it yourself no longer touch."
+      ]
+    },
+    {
       "version": "1.0.1",
       "date": "2026-12-06",
       "title": "Version 1.0.1",
