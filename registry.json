@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "brand": "Pigeon Studios",
-  "updated": "2026-11-08",
+  "updated": "2026-12-06",
   "api": "https://raw.githubusercontent.com/pigeon-studios-uk/pigeon-versions/main/api/v2/{slug}.json",
   "resources": {
     "pg-dumpster-diving": {
@@ -579,6 +579,18 @@
       "repository": "https://github.com/pigeon-studios-uk/pigeon-vehicle-doors",
       "store": null,
       "api": "api/v2/pigeon-vehicle-doors.json"
+    },
+    "steam-achievement-hunter": {
+      "name": "Steam Achievement Hunter",
+      "kind": "free",
+      "status": "active",
+      "version": "1.0.0",
+      "date": "2026-12-06",
+      "title": "Version 1.0.0",
+      "security": false,
+      "repository": "https://github.com/pigeon-studios-uk/steam-achievement-hunter",
+      "store": null,
+      "api": "api/v2/steam-achievement-hunter.json"
     }
   }
 }

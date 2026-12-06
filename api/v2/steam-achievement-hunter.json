@@ -1,0 +1,29 @@
+{
+  "schema": 2,
+  "slug": "steam-achievement-hunter",
+  "name": "Steam Achievement Hunter",
+  "status": "active",
+  "notice": null,
+  "latest": {
+    "version": "1.0.0",
+    "date": "2026-12-06",
+    "title": "Version 1.0.0",
+    "security": false,
+    "highlights": [
+      "Your whole library and your progress straight away, read from Steam on your PC.",
+      "Next easiest, Goals, Statistics and Compare with a friend on the Progress page.",
+      "Safe by default: a viewer until you turn on editing, with a backup before every save.",
+      "Achievement alerts while the app runs, without touching the game.",
+      "14 languages, dark and light themes."
+    ],
+    "url": "https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.0.0"
+  },
+  "minimum_version": null,
+  "security_releases": [],
+  "links": {
+    "download": "https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.0.0",
+    "repository": "https://github.com/pigeon-studios-uk/steam-achievement-hunter",
+    "store": null,
+    "support": "https://pigeonstudios.co.uk/support/"
+  }
+}
