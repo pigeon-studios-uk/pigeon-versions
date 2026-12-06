@@ -13,6 +13,19 @@
   "minimum_version": null,
   "releases": [
     {
+      "version": "1.0.1",
+      "date": "2026-12-06",
+      "title": "Version 1.0.1",
+      "security": false,
+      "url": "https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.0.1",
+      "notes": [
+        "The Licence and the Terms of Use and Disclaimer, as updated on our website on 6 December 2026. The Licence now gives free advice services for Scotland, Wales and Northern Ireland too, and both say…",
+        "The Progress page and every Settings tab now use the whole window, at any size. The completion bars scale to fit.",
+        "Settings → Legal lists the documents as cards, each with its own icon.",
+        "Settings → Credits shows the Pigeon Studios logo."
+      ]
+    },
+    {
       "version": "1.0.0",
       "date": "2026-12-06",
       "title": "Version 1.0.0",
