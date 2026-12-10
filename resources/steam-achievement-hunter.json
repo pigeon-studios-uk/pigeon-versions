@@ -13,6 +13,17 @@
   "minimum_version": null,
   "releases": [
     {
+      "version": "1.2.1",
+      "date": "2026-12-10",
+      "title": "A small fix to clearing your saved progress, and an updated Privacy Notice",
+      "security": false,
+      "url": "https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.2.1",
+      "notes": [
+        "Clear progress in Settings → Data also clears the game list the app keeps for a quick start.",
+        "The Privacy Notice covers the game list kept for a quick start, and downloading updates from GitHub with Update now."
+      ]
+    },
+    {
       "version": "1.2.0",
       "date": "2026-12-10",
       "title": "Version 1.2.0",
