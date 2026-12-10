@@ -5,23 +5,23 @@
   "status": "active",
   "notice": null,
   "latest": {
-    "version": "1.1.0",
+    "version": "1.2.0",
     "date": "2026-12-10",
-    "title": "Version 1.1.0",
+    "title": "Version 1.2.0",
     "security": false,
     "highlights": [
-      "The loading screen shows what it's doing while it reads your library: connecting to Steam, reading its list of games, finding the ones you own, and reading your saved progress, with a bar for the…",
-      "Your saved progress loads faster, because the files are read several at a time.",
-      "The download's name now includes its version, such as SteamAchievementHunter-1.1.0.exe.",
-      "Checking for updates only shows a popup when there's a newer version, with Download, Dismiss and Don't show again. Check now says \"You're up to date\" quietly under the version, and answers straight…",
-      "Popups stay where they open, in the middle of the window, instead of being dragged around."
+      "Update now updates the app from inside it: it downloads the new version, checks it against the SHA-256 published with the release, puts it in place of the old one and restarts. Your settings and…",
+      "Instant start: after the first time, your library from last time shows straight away, while the app checks Steam for changes behind it.",
+      "A History tab on the Progress page: a calendar of your last year, shaded by how many achievements you unlocked each day, and a timeline of every unlock with its date and time. Pick a day to see just…",
+      "Hidden achievements you don't have yet are blurred until you point at them, so they don't spoil the game. You can turn this off in Settings → General.",
+      "Achievement icons show for newer games. Steam no longer keeps their icons at the address the app used."
     ],
-    "url": "https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.1.0"
+    "url": "https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.2.0"
   },
   "minimum_version": null,
   "security_releases": [],
   "links": {
-    "download": "https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.1.0",
+    "download": "https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.2.0",
     "repository": "https://github.com/pigeon-studios-uk/steam-achievement-hunter",
     "store": null,
     "support": "https://pigeonstudios.co.uk/support/"
