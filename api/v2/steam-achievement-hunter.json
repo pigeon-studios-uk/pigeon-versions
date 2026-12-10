@@ -5,20 +5,23 @@
   "status": "active",
   "notice": null,
   "latest": {
-    "version": "1.0.2",
-    "date": "2026-12-06",
-    "title": "Small touches: progress cards say where to get the app, and Home is spaced evenly",
+    "version": "1.1.0",
+    "date": "2026-12-10",
+    "title": "Version 1.1.0",
     "security": false,
     "highlights": [
-      "Progress cards show where to get the app, pigeonstudios.co.uk, next to its name.",
-      "On Home, the scan card and Check it yourself no longer touch."
+      "The loading screen shows what it's doing while it reads your library: connecting to Steam, reading its list of games, finding the ones you own, and reading your saved progress, with a bar for the…",
+      "Your saved progress loads faster, because the files are read several at a time.",
+      "The download's name now includes its version, such as SteamAchievementHunter-1.1.0.exe.",
+      "Checking for updates only shows a popup when there's a newer version, with Download, Dismiss and Don't show again. Check now says \"You're up to date\" quietly under the version, and answers straight…",
+      "Popups stay where they open, in the middle of the window, instead of being dragged around."
     ],
-    "url": "https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.0.2"
+    "url": "https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.1.0"
   },
   "minimum_version": null,
   "security_releases": [],
   "links": {
-    "download": "https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.0.2",
+    "download": "https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.1.0",
     "repository": "https://github.com/pigeon-studios-uk/steam-achievement-hunter",
     "store": null,
     "support": "https://pigeonstudios.co.uk/support/"
