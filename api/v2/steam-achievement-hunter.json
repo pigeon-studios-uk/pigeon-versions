@@ -5,20 +5,19 @@
   "status": "active",
   "notice": null,
   "latest": {
-    "version": "1.2.1",
+    "version": "1.2.2",
     "date": "2026-12-10",
-    "title": "A small fix to clearing your saved progress, and an updated Privacy Notice",
+    "title": "A small fix to the Progress page straight after the app opens",
     "security": false,
     "highlights": [
-      "Clear progress in Settings → Data also clears the game list the app keeps for a quick start.",
-      "The Privacy Notice covers the game list kept for a quick start, and downloading updates from GitHub with Update now."
+      "Straight after the app opens, the Progress page says it's still loading from Steam, instead of showing 0 for a moment."
     ],
-    "url": "https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.2.1"
+    "url": "https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.2.2"
   },
   "minimum_version": null,
   "security_releases": [],
   "links": {
-    "download": "https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.2.1",
+    "download": "https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.2.2",
     "repository": "https://github.com/pigeon-studios-uk/steam-achievement-hunter",
     "store": null,
     "support": "https://pigeonstudios.co.uk/support/"

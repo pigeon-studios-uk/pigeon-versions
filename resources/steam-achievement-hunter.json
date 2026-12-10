@@ -13,6 +13,16 @@
   "minimum_version": null,
   "releases": [
     {
+      "version": "1.2.2",
+      "date": "2026-12-10",
+      "title": "A small fix to the Progress page straight after the app opens",
+      "security": false,
+      "url": "https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.2.2",
+      "notes": [
+        "Straight after the app opens, the Progress page says it's still loading from Steam, instead of showing 0 for a moment."
+      ]
+    },
+    {
       "version": "1.2.1",
       "date": "2026-12-10",
       "title": "A small fix to clearing your saved progress, and an updated Privacy Notice",
