@@ -5,19 +5,23 @@
   "status": "active",
   "notice": null,
   "latest": {
-    "version": "1.2.2",
-    "date": "2026-12-10",
-    "title": "A small fix to the Progress page straight after the app opens",
+    "version": "1.3.0",
+    "date": "2026-12-11",
+    "title": "Version 1.3.0",
     "security": false,
     "highlights": [
-      "Straight after the app opens, the Progress page says it's still loading from Steam, instead of showing 0 for a moment."
+      "Idle: a new switch at the top of the sidebar flips between Achievements and Idle. In Idle, click games in your list to have Steam count them as played, without opening them. Shift-click adds a…",
+      "Set a target for each game, as hours idled or as its total on Steam, with +1 h, +5 h and +24 h buttons and a default for new games in Settings → Idle. A game stops by itself when it gets there.",
+      "Steam counts 32 games at once; add more and they wait their turn.",
+      "The idle list is kept when you quit, and can start again by itself, including with Start with Windows.",
+      "Starting a game in Steam that's being idled hands over to the real game straight away, and idling carries on when you close it. You can also pause all idling while you play any game, or idle only…"
     ],
-    "url": "https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.2.2"
+    "url": "https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.3.0"
   },
   "minimum_version": null,
   "security_releases": [],
   "links": {
-    "download": "https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.2.2",
+    "download": "https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.3.0",
     "repository": "https://github.com/pigeon-studios-uk/steam-achievement-hunter",
     "store": null,
     "support": "https://pigeonstudios.co.uk/support/"

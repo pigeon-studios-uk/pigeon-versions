@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "brand": "Pigeon Studios",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "api": "https://raw.githubusercontent.com/pigeon-studios-uk/pigeon-versions/main/api/v2/{slug}.json",
   "resources": {
     "pg-dumpster-diving": {
@@ -584,9 +584,9 @@
       "name": "Steam Achievement Hunter",
       "kind": "free",
       "status": "active",
-      "version": "1.2.2",
-      "date": "2026-12-10",
-      "title": "A small fix to the Progress page straight after the app opens",
+      "version": "1.3.0",
+      "date": "2026-12-11",
+      "title": "Version 1.3.0",
       "security": false,
       "repository": "https://github.com/pigeon-studios-uk/steam-achievement-hunter",
       "store": null,
