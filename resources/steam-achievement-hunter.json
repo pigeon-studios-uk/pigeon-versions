@@ -13,6 +13,16 @@
   "minimum_version": null,
   "releases": [
     {
+      "version": "1.3.1",
+      "date": "2026-12-28",
+      "title": "A fix for the library not loading after Steam's latest update",
+      "security": false,
+      "url": "https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.3.1",
+      "notes": [
+        "Your library loads again after Steam's late 2026 update, which changed how Steam stores its list of games. Before, the app stopped with \"Could not find file ... appinfo.vdf\"."
+      ]
+    },
+    {
       "version": "1.3.0",
       "date": "2026-12-11",
       "title": "Version 1.3.0",
