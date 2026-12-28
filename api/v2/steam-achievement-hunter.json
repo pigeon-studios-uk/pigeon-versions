@@ -5,19 +5,21 @@
   "status": "active",
   "notice": null,
   "latest": {
-    "version": "1.3.1",
+    "version": "1.4.0",
     "date": "2026-12-28",
-    "title": "A fix for the library not loading after Steam's latest update",
+    "title": "A clearer error screen that can get you a newer version when the app can't start",
     "security": false,
     "highlights": [
-      "Your library loads again after Steam's late 2026 update, which changed how Steam stores its list of games. Before, the app stopped with \"Could not find file ... appinfo.vdf\"."
+      "If the app can't start because something went wrong, it now checks for a newer version there too, and the error screen has a Check for updates button.",
+      "The error screen is clearer: what to do comes first, and the technical details sit in their own box with a copy button.",
+      "Check for updates on the \"This version of Steam isn't supported yet\" screen now says when you're up to date, instead of seeming to do nothing."
     ],
-    "url": "https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.3.1"
+    "url": "https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.4.0"
   },
   "minimum_version": null,
   "security_releases": [],
   "links": {
-    "download": "https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.3.1",
+    "download": "https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.4.0",
     "repository": "https://github.com/pigeon-studios-uk/steam-achievement-hunter",
     "store": null,
     "support": "https://pigeonstudios.co.uk/support/"
