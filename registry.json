@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "brand": "Pigeon Studios",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "api": "https://raw.githubusercontent.com/pigeon-studios-uk/pigeon-versions/main/api/v2/{slug}.json",
   "resources": {
     "pg-dumpster-diving": {
@@ -584,9 +584,9 @@
       "name": "Steam Achievement Hunter",
       "kind": "free",
       "status": "active",
-      "version": "1.4.0",
-      "date": "2026-12-28",
-      "title": "A clearer error screen that can get you a newer version when the app can't start",
+      "version": "1.4.1",
+      "date": "2026-12-29",
+      "title": "Fixes for saving: your idle list, progress found online, and JSON exports",
       "security": false,
       "repository": "https://github.com/pigeon-studios-uk/steam-achievement-hunter",
       "store": null,

@@ -5,21 +5,21 @@
   "status": "active",
   "notice": null,
   "latest": {
-    "version": "1.4.0",
-    "date": "2026-12-28",
-    "title": "A clearer error screen that can get you a newer version when the app can't start",
+    "version": "1.4.1",
+    "date": "2026-12-29",
+    "title": "Fixes for saving: your idle list, progress found online, and JSON exports",
     "security": false,
     "highlights": [
-      "If the app can't start because something went wrong, it now checks for a newer version there too, and the error screen has a Check for updates button.",
-      "The error screen is clearer: what to do comes first, and the technical details sit in their own box with a copy button.",
-      "Check for updates on the \"This version of Steam isn't supported yet\" screen now says when you're up to date, instead of seeming to do nothing."
+      "Your idle list is saved again, instead of showing \"The deserialization constructor for type 'Hunter.Core.IdleStore+A'...\" and being forgotten when you close the app.",
+      "Checking your progress online gets through your whole library, instead of stopping after about 20 games, and the counts it finds are saved for next time.",
+      "Exporting your achievements as JSON works again."
     ],
-    "url": "https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.4.0"
+    "url": "https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.4.1"
   },
   "minimum_version": null,
   "security_releases": [],
   "links": {
-    "download": "https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.4.0",
+    "download": "https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.4.1",
     "repository": "https://github.com/pigeon-studios-uk/steam-achievement-hunter",
     "store": null,
     "support": "https://pigeonstudios.co.uk/support/"
