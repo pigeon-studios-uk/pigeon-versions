@@ -13,6 +13,16 @@
   "minimum_version": null,
   "releases": [
     {
+      "version": "1.4.2",
+      "date": "2026-12-29",
+      "title": "Find achievements by what they ask you to do",
+      "security": false,
+      "url": "https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.4.2",
+      "notes": [
+        "Searching in Next easiest now looks in achievement descriptions too, not just the names of games and achievements."
+      ]
+    },
+    {
       "version": "1.4.1",
       "date": "2026-12-29",
       "title": "Fixes for saving: your idle list, progress found online, and JSON exports",
