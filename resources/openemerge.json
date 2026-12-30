@@ -13,6 +13,20 @@
   "minimum_version": null,
   "releases": [
     {
+      "version": "2.4.0",
+      "date": "2026-12-30",
+      "title": "Version 2.4.0",
+      "security": false,
+      "url": "https://github.com/pigeon-studios-uk/openemerge/releases/tag/v2.4.0",
+      "notes": [
+        "A full handbook in Help. Press F1 to open it. It covers everything in the app, and how to make every type of mod: vehicles, liveries, sounds, calls, maps, scripts and more, with examples you can copy.",
+        "Search in Help, and a File reference with every setting for every type of file.",
+        "F1 in the Code editor opens the page for the file you're working on.",
+        "Save all of Help as one text file, to read anywhere or give to an AI that's helping you.",
+        "F1 used to open About. It's still in the Help menu."
+      ]
+    },
+    {
       "version": "2.3.0",
       "date": "2026-12-30",
       "title": "Version 2.3.0",
