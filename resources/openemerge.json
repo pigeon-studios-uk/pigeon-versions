@@ -13,6 +13,20 @@
   "minimum_version": null,
   "releases": [
     {
+      "version": "2.3.0",
+      "date": "2026-12-30",
+      "title": "Version 2.3.0",
+      "security": false,
+      "url": "https://github.com/pigeon-studios-uk/openemerge/releases/tag/v2.3.0",
+      "notes": [
+        "Liveries for vehicles from mods. Every vehicle in your Mods folder and the Steam Workshop now has its own texture bundle, like the game's. Replace a texture with your own picture, use the panel…",
+        "Paint templates. If you made the vehicle, you can include a blank paint template with it. Other people can save it, or start their livery from it.",
+        "Put in the game. One button puts your mod in the game's Mods folder, or updates it there. The textures window says if it's in the game yet.",
+        "The whole Vehicles list now shows every vehicle's textures next to it.",
+        "One thin bar at the bottom. It shows what's in the folder, what's selected and your mod. Click the folder type for more about it, or the version to see what's new. The buttons that were there are in…"
+      ]
+    },
+    {
       "version": "2.2.1",
       "date": "2026-12-30",
       "title": "The first version anyone can download",
