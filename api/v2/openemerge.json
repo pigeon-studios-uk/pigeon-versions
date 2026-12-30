@@ -5,23 +5,23 @@
   "status": "active",
   "notice": null,
   "latest": {
-    "version": "2.4.0",
+    "version": "2.5.0",
     "date": "2026-12-30",
-    "title": "Version 2.4.0",
+    "title": "Version 2.5.0",
     "security": false,
     "highlights": [
-      "A full handbook in Help. Press F1 to open it. It covers everything in the app, and how to make every type of mod: vehicles, liveries, sounds, calls, maps, scripts and more, with examples you can copy.",
-      "Search in Help, and a File reference with every setting for every type of file.",
-      "F1 in the Code editor opens the page for the file you're working on.",
-      "Save all of Help as one text file, to read anywhere or give to an AI that's helping you.",
-      "F1 used to open About. It's still in the Help menu."
+      "A new livery asks which truck it's for, then opens that truck's textures. There's no code to write.",
+      "Choose the missing file… on the Check page puts back a picture or sound your mod uses but doesn't have.",
+      "Share… next to a truck's textures, Paint the truck… for liveries, and Copy link for mods on the Workshop.",
+      "The Share page lists what's done and what's left, with a button that takes you to each one. Upload… tells you what's missing instead of being grey.",
+      "You choose who can see a new Workshop mod. Before, it was set to only you, so friends couldn't get it."
     ],
-    "url": "https://github.com/pigeon-studios-uk/openemerge/releases/tag/v2.4.0"
+    "url": "https://github.com/pigeon-studios-uk/openemerge/releases/tag/v2.5.0"
   },
   "minimum_version": null,
   "security_releases": [],
   "links": {
-    "download": "https://github.com/pigeon-studios-uk/openemerge/releases/tag/v2.4.0",
+    "download": "https://github.com/pigeon-studios-uk/openemerge/releases/tag/v2.5.0",
     "repository": "https://github.com/pigeon-studios-uk/openemerge",
     "store": null,
     "support": "https://pigeonstudios.co.uk/support/"

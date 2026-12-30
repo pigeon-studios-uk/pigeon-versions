@@ -13,6 +13,20 @@
   "minimum_version": null,
   "releases": [
     {
+      "version": "2.5.0",
+      "date": "2026-12-30",
+      "title": "Version 2.5.0",
+      "security": false,
+      "url": "https://github.com/pigeon-studios-uk/openemerge/releases/tag/v2.5.0",
+      "notes": [
+        "A new livery asks which truck it's for, then opens that truck's textures. There's no code to write.",
+        "Choose the missing file… on the Check page puts back a picture or sound your mod uses but doesn't have.",
+        "Share… next to a truck's textures, Paint the truck… for liveries, and Copy link for mods on the Workshop.",
+        "The Share page lists what's done and what's left, with a button that takes you to each one. Upload… tells you what's missing instead of being grey.",
+        "You choose who can see a new Workshop mod. Before, it was set to only you, so friends couldn't get it."
+      ]
+    },
+    {
       "version": "2.4.0",
       "date": "2026-12-30",
       "title": "Version 2.4.0",
