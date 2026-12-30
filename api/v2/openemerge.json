@@ -1,0 +1,29 @@
+{
+  "schema": 2,
+  "slug": "openemerge",
+  "name": "OpenEmerge",
+  "status": "active",
+  "notice": null,
+  "latest": {
+    "version": "2.2.1",
+    "date": "2026-12-30",
+    "title": "The first version anyone can download",
+    "security": false,
+    "highlights": [
+      "See everything in the game. Look through EmergeNYC's vehicles, world, textures, sounds and files in one explorer, with a list, tags, favourites and a search over the whole game.",
+      "Look at any vehicle in 3D. Turn it, open its parts, see its triangle count and wear any livery you have installed. Very detailed models get a warning.",
+      "Look inside the mods you have. Vehicles from your Mods folder and the Steam Workshop open in 3D next to the game's own, wearing their own liveries. Their props, textures and sounds open too. For…",
+      "Make your own mods. Turn on Edit mode to replace pictures, change settings and write scripts. The code editor knows every field of all 24 mod types in the official mod kit (1.2.0), suggests them as…",
+      "Create a mod. Pick one of 24 types, from sirens and liveries to calls and scripts. The app makes its folder in your Mods folder, most with a small example to start from."
+    ],
+    "url": "https://github.com/pigeon-studios-uk/openemerge/releases/tag/v2.2.1"
+  },
+  "minimum_version": null,
+  "security_releases": [],
+  "links": {
+    "download": "https://github.com/pigeon-studios-uk/openemerge/releases/tag/v2.2.1",
+    "repository": "https://github.com/pigeon-studios-uk/openemerge",
+    "store": null,
+    "support": "https://pigeonstudios.co.uk/support/"
+  }
+}

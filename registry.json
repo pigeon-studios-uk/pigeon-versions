@@ -1,9 +1,21 @@
 {
   "schema": 2,
   "brand": "Pigeon Studios",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "api": "https://raw.githubusercontent.com/pigeon-studios-uk/pigeon-versions/main/api/v2/{slug}.json",
   "resources": {
+    "openemerge": {
+      "name": "OpenEmerge",
+      "kind": "free",
+      "status": "active",
+      "version": "2.2.1",
+      "date": "2026-12-30",
+      "title": "The first version anyone can download",
+      "security": false,
+      "repository": "https://github.com/pigeon-studios-uk/openemerge",
+      "store": null,
+      "api": "api/v2/openemerge.json"
+    },
     "pg-dumpster-diving": {
       "name": "Dumpster Diving",
       "kind": "paid",
