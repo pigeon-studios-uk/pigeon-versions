@@ -1,16 +1,16 @@
 {
   "schema": 2,
   "brand": "Pigeon Studios",
-  "updated": "2026-12-30",
+  "updated": "2027-01-02",
   "api": "https://raw.githubusercontent.com/pigeon-studios-uk/pigeon-versions/main/api/v2/{slug}.json",
   "resources": {
     "openemerge": {
       "name": "OpenEmerge",
       "kind": "free",
       "status": "active",
-      "version": "2.5.0",
-      "date": "2026-12-30",
-      "title": "Version 2.5.0",
+      "version": "2.6.0",
+      "date": "2027-01-02",
+      "title": "Version 2.6.0",
       "security": false,
       "repository": "https://github.com/pigeon-studios-uk/openemerge",
       "store": null,

@@ -13,6 +13,20 @@
   "minimum_version": null,
   "releases": [
     {
+      "version": "2.6.0",
+      "date": "2027-01-02",
+      "title": "Version 2.6.0",
+      "security": false,
+      "url": "https://github.com/pigeon-studios-uk/openemerge/releases/tag/v2.6.0",
+      "notes": [
+        "New flash pattern… is an editor for warning lights. Click the steps, press Play, and see it on a real truck.",
+        "New siren… is an editor for sirens, with buttons like a siren box so you can hear each sound as you work.",
+        "New call… is an editor for FDNY, EMS and NYPD calls, fires and patients. Every setting says what it does.",
+        "The flash and siren editors show the truck in 3D on a street from the game, at night or by day. Its own lights light up the road and buildings. You see the front and back at once, and turning one…",
+        "Test this mod (F9) starts EmergeNYC with your mod in test mode. You don't have to type anything into Steam any more."
+      ]
+    },
+    {
       "version": "2.5.0",
       "date": "2026-12-30",
       "title": "Version 2.5.0",

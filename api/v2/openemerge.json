@@ -5,23 +5,23 @@
   "status": "active",
   "notice": null,
   "latest": {
-    "version": "2.5.0",
-    "date": "2026-12-30",
-    "title": "Version 2.5.0",
+    "version": "2.6.0",
+    "date": "2027-01-02",
+    "title": "Version 2.6.0",
     "security": false,
     "highlights": [
-      "A new livery asks which truck it's for, then opens that truck's textures. There's no code to write.",
-      "Choose the missing file… on the Check page puts back a picture or sound your mod uses but doesn't have.",
-      "Share… next to a truck's textures, Paint the truck… for liveries, and Copy link for mods on the Workshop.",
-      "The Share page lists what's done and what's left, with a button that takes you to each one. Upload… tells you what's missing instead of being grey.",
-      "You choose who can see a new Workshop mod. Before, it was set to only you, so friends couldn't get it."
+      "New flash pattern… is an editor for warning lights. Click the steps, press Play, and see it on a real truck.",
+      "New siren… is an editor for sirens, with buttons like a siren box so you can hear each sound as you work.",
+      "New call… is an editor for FDNY, EMS and NYPD calls, fires and patients. Every setting says what it does.",
+      "The flash and siren editors show the truck in 3D on a street from the game, at night or by day. Its own lights light up the road and buildings. You see the front and back at once, and turning one…",
+      "Test this mod (F9) starts EmergeNYC with your mod in test mode. You don't have to type anything into Steam any more."
     ],
-    "url": "https://github.com/pigeon-studios-uk/openemerge/releases/tag/v2.5.0"
+    "url": "https://github.com/pigeon-studios-uk/openemerge/releases/tag/v2.6.0"
   },
   "minimum_version": null,
   "security_releases": [],
   "links": {
-    "download": "https://github.com/pigeon-studios-uk/openemerge/releases/tag/v2.5.0",
+    "download": "https://github.com/pigeon-studios-uk/openemerge/releases/tag/v2.6.0",
     "repository": "https://github.com/pigeon-studios-uk/openemerge",
     "store": null,
     "support": "https://pigeonstudios.co.uk/support/"
